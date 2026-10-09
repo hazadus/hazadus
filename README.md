@@ -27,6 +27,8 @@
 Личные проекты:
 
 - 📚 [Dict](https://dict.amgold.ru): персональный словарь для любых языков (Full stack / Nuxt).
+- 📝 [Reader](https://reader.amgold.ru): персональная читалка RSS с кучей удобных возможностей (Full stack / Nuxt + FastAPI)
+- 🔈 [Теория аудио](https://hazadus.github.io/audio-theory/): персональный учебник по теории звука и цифровой обработке аудио (Astro).
 - 💬 [gh-commitmsg](https://github.com/hazadus/gh-commitmsg): расширение для GitHub CLI для генерации сообщений для коммитов в стиле conventional commit (Go).
 - ⏱️ [TogglTrackBar](https://github.com/hazadus/TogglTrackBar): приложение для управления записями времени в TogglTrack из строки меню macOS (Swift/SwiftUI).
 - 🪵 [Logstream](https://github.com/hazadus/go-logstream): стриминг обновлений лог-файла через SSE (Go).
