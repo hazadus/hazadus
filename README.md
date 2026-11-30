@@ -1,9 +1,3 @@
-## Привет всем 👋!
-
-Меня зовут Александр, я – full-stack web разработчик.
-
-Мои основные технологии: Python, FastAPI, Django, PostgreSQL; TypeScript, Vue/Nuxt. Люблю и всегда рад поработать на Go!
-
 Связаться со мной:
 - 💬 Телеграм: [@hazadus](https://t.me/hazadus).
 
