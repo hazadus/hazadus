@@ -20,6 +20,7 @@
 ----
 Личные проекты:
 
+- 🗺️ [RailMap](https://railmap.amgold.ru): интерактивная схема железных дорог России (Full stack / Nuxt).
 - 📚 [Dict](https://dict.amgold.ru): персональный словарь для любых языков (Full stack / Nuxt).
 - 📝 [Reader](https://reader.amgold.ru): персональная читалка RSS с кучей удобных возможностей (Full stack / Nuxt + FastAPI)
 - 🔈 [Теория аудио](https://hazadus.github.io/audio-theory/): персональный учебник по теории звука и цифровой обработке аудио (Astro).
